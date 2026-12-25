@@ -47,7 +47,7 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://www.tryleap.ai/docs/sdks"
+Homepage = "https://www.tryleap.ai/developers"
 Documentation = "https://www.tryleap.ai/docs/sdks"
 Repository = "https://github.com/leap-ai/leap-python"
 Issues = "https://github.com/leap-ai/leap-python/issues"

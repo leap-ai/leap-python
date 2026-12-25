@@ -11,11 +11,7 @@ Official Python SDK (synchronous and asynchronous) for the [Leap API](https://ww
 Requires Python 3.10 or later.
 
 ```sh
-# Install from PyPI (once v2.0.1 is published)
 pip install leap-ai
-
-# Or install directly from GitHub today
-pip install "git+https://github.com/leap-ai/leap-python.git@v2.0.1"
 ```
 
 ## Quickstart
@@ -133,6 +129,7 @@ python3 scripts/check_drift.py --live
 
 ## Related Leap repositories
 
+- Packages: [PyPI `leap-ai`](https://pypi.org/project/leap-ai/) · [npm `@leap-ai/sdk`](https://www.npmjs.com/package/@leap-ai/sdk) · [npm `@leap-ai/cli`](https://www.npmjs.com/package/@leap-ai/cli)
 - [Leap TypeScript SDK (`@leap-ai/sdk`)](https://github.com/leap-ai/leap-js)
 - [Leap CLI (`@leap-ai/cli`)](https://github.com/leap-ai/cli) · [Homebrew tap](https://github.com/leap-ai/homebrew-tap)
 - [Leap Agent Skills (Claude Code, Codex, Cursor)](https://github.com/leap-ai/skills)
