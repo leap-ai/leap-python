@@ -14,7 +14,7 @@ import httpx
 from ._errors import LeapError
 
 DEFAULT_BASE_URL = "https://api.tryleap.ai"
-SDK_VERSION = "2.0.0"
+SDK_VERSION = "2.0.1"
 
 FINAL_STATUSES = frozenset({"succeeded", "failed", "canceled"})
 RETRYABLE_STATUSES = frozenset({408, 429, 500, 502, 503, 504})

@@ -8,14 +8,14 @@ Official Python SDK (synchronous and asynchronous) for the [Leap API](https://ww
 
 ## Install
 
-Requires Python 3.9 or later.
+Requires Python 3.10 or later.
 
 ```sh
-# Install from PyPI (once v2.0.0 is published)
+# Install from PyPI (once v2.0.1 is published)
 pip install leap-ai
 
 # Or install directly from GitHub today
-pip install "git+https://github.com/leap-ai/leap-python.git@v2.0.0"
+pip install "git+https://github.com/leap-ai/leap-python.git@v2.0.1"
 ```
 
 ## Quickstart

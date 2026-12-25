@@ -4,12 +4,12 @@ build-backend = "hatchling.build"
 
 [project]
 name = "leap-ai"
-version = "2.0.0"
+version = "2.0.1"
 description = "Official Python SDK (sync and async) for the Leap API — generated from Leap's OpenAPI 3.1 specification."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [
   { name = "Fuen, Inc.", email = "hello@tryleap.ai" },
 ]
@@ -30,7 +30,6 @@ classifiers = [
   "Development Status :: 5 - Production/Stable",
   "Intended Audience :: Developers",
   "Programming Language :: Python :: 3",
-  "Programming Language :: Python :: 3.9",
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
